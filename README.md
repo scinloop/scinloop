@@ -22,9 +22,27 @@
 
 ## 技术栈
 
-- **应用**　`React` · `TypeScript` · `Vite` · `Vue`
-- **后端与数据**　`Python` · `FastAPI` · `SQLite` · `Java`
-- **实验**　`TensorFlow` · `Jupyter Notebook`
+<p>
+  <strong>应用</strong><br>
+  <img src="./assets/stack/react.svg" alt="React" height="32">
+  <img src="./assets/stack/typescript.svg" alt="TypeScript" height="32">
+  <img src="./assets/stack/vite.svg" alt="Vite" height="32">
+  <img src="./assets/stack/vuedotjs.svg" alt="Vue" height="32">
+</p>
+
+<p>
+  <strong>后端与数据</strong><br>
+  <img src="./assets/stack/python.svg" alt="Python" height="32">
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI" height="32">
+  <img src="./assets/stack/sqlite.svg" alt="SQLite" height="32">
+  <img src="./assets/stack/java.svg" alt="Java" height="32">
+</p>
+
+<p>
+  <strong>实验</strong><br>
+  <img src="./assets/stack/tensorflow.svg" alt="TensorFlow" height="32">
+  <img src="./assets/stack/jupyter.svg" alt="Jupyter Notebook" height="32">
+</p>
 
 ## 科研与实验
 

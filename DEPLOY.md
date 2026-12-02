@@ -31,3 +31,7 @@ python3 scripts/generate.py --design-only  # 离线重建 Banner 与打字动画
 - 统计卡统计账号拥有的公开仓库（含 Fork）、账号拥有的公开非 Fork 仓库的星标总和、关注者数，以及同一日历窗口的贡献合计。工作流提供内置 `GITHUB_TOKEN` 给 REST API，贡献日历始终匿名抓取。
 - 贡献日历来自 GitHub 页面 HTML。若其结构变化，生成器会报错，工作流会保留上一次成功提交的资源。修复 `CalendarParser` 后重新运行即可。Actions 只在图片有变化时提交。
 - 科研区目前只列可查的课程实验与公开 Notebook。公开主页中的 `nuist` 字段不足以确认当前院校或身份。添加个人 ORCID、论文 DOI、实验室主页等内容时，使用本人确认且可公开的链接。
+
+## 技术栈图标
+
+技术栈徽标保存在 `assets/stack/`，颜色随浏览器的深浅色偏好切换。品牌图形来自 [Simple Icons（CC0）](https://github.com/simple-icons/simple-icons/tree/b272c440b09ea0d2518bc5f3f27bfd028382dcde) 与 [Devicon（Java，MIT）](https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6)，Devicon 许可文本随图标保存。
