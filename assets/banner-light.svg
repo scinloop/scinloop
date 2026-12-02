@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 258" width="960" height="258" role="img"><title>scinloop · GitHub profile</title>
+<rect x=".5" y=".5" width="959" height="257" rx="18" fill="#f5f9fc" stroke="#c9dbe7"/>
+<g stroke="#dce8ef" fill="none"><path d="M566 25v208 M566 44h362"/><path d="M590 25v208 M566 56h362"/><path d="M614 25v208 M566 68h362"/><path d="M638 25v208 M566 80h362"/><path d="M662 25v208 M566 92h362"/><path d="M686 25v208 M566 104h362"/><path d="M710 25v208 M566 116h362"/><path d="M734 25v208 M566 128h362"/><path d="M758 25v208 M566 140h362"/><path d="M782 25v208 M566 152h362"/><path d="M806 25v208 M566 164h362"/><path d="M830 25v208 M566 176h362"/><path d="M854 25v208 M566 188h362"/><path d="M878 25v208 M566 200h362"/><path d="M902 25v208 M566 212h362"/></g>
+<g stroke="#006c72" fill="none" stroke-width="1.5" stroke-linejoin="round"><path d="M574 160h55l35-35h46l37-38h47l45 45h65"/><path opacity=".55" d="M601 195h88l38-37h56l19 19h70l29-29"/><path opacity=".35" d="M634 67h89l23 23m72-37h45l35 35"/></g>
+<g stroke="#006c72" fill="#f5f9fc" stroke-width="1.5"><circle cx="574" cy="160" r="4"/><circle cx="710" cy="125" r="4"/><circle cx="794" cy="87" r="4"/><circle cx="904" cy="132" r="4"/><circle cx="601" cy="195" r="4"/><circle cx="872" cy="177" r="4"/><circle cx="634" cy="67" r="4"/><circle cx="818" cy="53" r="4"/></g>
+<rect x="48" y="49" width="22" height="3" rx="1.5" fill="#006c72"/>
+<text x="82" y="55" fill="#426076" font-size="16" font-family="monospace" font-weight="700">GITHUB PROFILE</text>
+<text x="44" y="149" fill="#112739" font-size="84" font-family="system-ui, sans-serif" font-weight="700">scinloop</text>
+<path d="M48 176h476" stroke="#c9dbe7"/>
+<text x="48" y="214" fill="#006c72" font-size="20" font-family="monospace" font-weight="700">PROJECTS / CODE / EXPERIMENTS</text>
+
+</svg>
