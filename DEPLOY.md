@@ -34,4 +34,4 @@ python3 scripts/generate.py --design-only  # 离线重建 Banner 与打字动画
 
 ## 技术栈图标
 
-技术栈徽标保存在 `assets/stack/`，颜色随浏览器的深浅色偏好切换。品牌图形来自 [Simple Icons（CC0）](https://github.com/simple-icons/simple-icons/tree/b272c440b09ea0d2518bc5f3f27bfd028382dcde) 与 [Devicon（Java，MIT）](https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6)，Devicon 许可文本随图标保存。
+原版 SVG 来自 [Skill Icons](https://github.com/tandpfun/skill-icons/tree/7f7e691e71aec64e8354bf697835e009d1ad80f8)，随仓库保存在 `assets/skill-icons/`。有深浅两个版本的图标通过 `<picture>` 切换，原站使用单一版本的图标沿用原版。Jupyter Notebook 保留为文字。

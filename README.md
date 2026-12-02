@@ -24,25 +24,44 @@
 
 <p>
   <strong>应用</strong><br>
-  <img src="./assets/stack/react.svg" alt="React" height="32">
-  <img src="./assets/stack/typescript.svg" alt="TypeScript" height="32">
-  <img src="./assets/stack/vite.svg" alt="Vite" height="32">
-  <img src="./assets/stack/vuedotjs.svg" alt="Vue" height="32">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/React-Dark.svg">
+    <img src="./assets/skill-icons/React-Light.svg" alt="React" width="42" height="42">
+  </picture>
+  <img src="./assets/skill-icons/TypeScript.svg" alt="TypeScript" width="42" height="42">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Vite-Dark.svg">
+    <img src="./assets/skill-icons/Vite-Light.svg" alt="Vite" width="42" height="42">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/VueJS-Dark.svg">
+    <img src="./assets/skill-icons/VueJS-Light.svg" alt="Vue" width="42" height="42">
+  </picture>
 </p>
 
 <p>
   <strong>后端与数据</strong><br>
-  <img src="./assets/stack/python.svg" alt="Python" height="32">
-  <img src="./assets/stack/fastapi.svg" alt="FastAPI" height="32">
-  <img src="./assets/stack/sqlite.svg" alt="SQLite" height="32">
-  <img src="./assets/stack/java.svg" alt="Java" height="32">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Python-Dark.svg">
+    <img src="./assets/skill-icons/Python-Light.svg" alt="Python" width="42" height="42">
+  </picture>
+  <img src="./assets/skill-icons/FastAPI.svg" alt="FastAPI" width="42" height="42">
+  <img src="./assets/skill-icons/SQLite.svg" alt="SQLite" width="42" height="42">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Java-Dark.svg">
+    <img src="./assets/skill-icons/Java-Light.svg" alt="Java" width="42" height="42">
+  </picture>
 </p>
 
 <p>
   <strong>实验</strong><br>
-  <img src="./assets/stack/tensorflow.svg" alt="TensorFlow" height="32">
-  <img src="./assets/stack/jupyter.svg" alt="Jupyter Notebook" height="32">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/TensorFlow-Dark.svg">
+    <img src="./assets/skill-icons/TensorFlow-Light.svg" alt="TensorFlow" width="42" height="42">
+  </picture>
 </p>
+
+`Jupyter Notebook`
 
 ## 科研与实验
 
