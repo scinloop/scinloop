@@ -11,6 +11,7 @@ import math
 import os
 from pathlib import Path
 import re
+from time import sleep
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -79,11 +80,14 @@ class CalendarParser(HTMLParser):
 
 def search_count(endpoint, query):
     params = urlencode({"q": f"author:{USER} is:public {query}".strip(), "per_page": 1})
-    with request(f"https://api.github.com/search/{endpoint}?{params}", api=True) as response:
-        result = json.load(response)
-    if result["incomplete_results"]:
-        raise ValueError(f"Incomplete GitHub search results for {endpoint}: {query}")
-    return result["total_count"]
+    for delay in (0, 2, 5):
+        if delay:
+            sleep(delay)
+        with request(f"https://api.github.com/search/{endpoint}?{params}", api=True) as response:
+            result = json.load(response)
+        if not result["incomplete_results"]:
+            return result["total_count"]
+    raise ValueError(f"Incomplete GitHub search results for {endpoint}: {query}")
 
 
 def repository_languages(repo):
