@@ -22,46 +22,73 @@
 
 ## 技术栈
 
-<p>
-  <strong>应用</strong><br>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/React-Dark.svg">
-    <img src="./assets/skill-icons/React-Light.svg" alt="React" width="42" height="42">
-  </picture>
-  <img src="./assets/skill-icons/TypeScript.svg" alt="TypeScript" width="42" height="42">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Vite-Dark.svg">
-    <img src="./assets/skill-icons/Vite-Light.svg" alt="Vite" width="42" height="42">
+    <img src="./assets/skill-icons/React-Light.svg" alt="React" width="56" height="56">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/VueJS-Dark.svg">
-    <img src="./assets/skill-icons/VueJS-Light.svg" alt="Vue" width="42" height="42">
+    <img src="./assets/skill-icons/VueJS-Light.svg" alt="Vue" width="56" height="56">
   </picture>
-</p>
-
-<p>
-  <strong>后端与数据</strong><br>
+  <img src="./assets/skill-icons/TypeScript.svg" alt="TypeScript" width="56" height="56">
+  <img src="./assets/skill-icons/JavaScript.svg" alt="JavaScript" width="56" height="56">
+  <img src="./assets/skill-icons/HTML.svg" alt="HTML" width="56" height="56">
+  <img src="./assets/skill-icons/CSS.svg" alt="CSS" width="56" height="56">
+  <img src="./assets/skill-icons/Sass.svg" alt="Sass" width="56" height="56">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Vite-Dark.svg">
+    <img src="./assets/skill-icons/Vite-Light.svg" alt="Vite" width="56" height="56">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Webpack-Dark.svg">
+    <img src="./assets/skill-icons/Webpack-Light.svg" alt="Webpack" width="56" height="56">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/NodeJS-Dark.svg">
+    <img src="./assets/skill-icons/NodeJS-Light.svg" alt="Node.js" width="56" height="56">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Npm-Dark.svg">
+    <img src="./assets/skill-icons/Npm-Light.svg" alt="npm" width="56" height="56">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Pnpm-Dark.svg">
+    <img src="./assets/skill-icons/Pnpm-Light.svg" alt="pnpm" width="56" height="56">
+  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Python-Dark.svg">
-    <img src="./assets/skill-icons/Python-Light.svg" alt="Python" width="42" height="42">
+    <img src="./assets/skill-icons/Python-Light.svg" alt="Python" width="56" height="56">
   </picture>
-  <img src="./assets/skill-icons/FastAPI.svg" alt="FastAPI" width="42" height="42">
-  <img src="./assets/skill-icons/SQLite.svg" alt="SQLite" width="42" height="42">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Java-Dark.svg">
-    <img src="./assets/skill-icons/Java-Light.svg" alt="Java" width="42" height="42">
-  </picture>
-</p>
-
-<p>
-  <strong>实验</strong><br>
+  <img src="./assets/skill-icons/FastAPI.svg" alt="FastAPI" width="56" height="56">
+  <img src="./assets/skill-icons/SQLite.svg" alt="SQLite" width="56" height="56">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/TensorFlow-Dark.svg">
-    <img src="./assets/skill-icons/TensorFlow-Light.svg" alt="TensorFlow" width="42" height="42">
+    <img src="./assets/skill-icons/TensorFlow-Light.svg" alt="TensorFlow" width="56" height="56">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Java-Dark.svg">
+    <img src="./assets/skill-icons/Java-Light.svg" alt="Java" width="56" height="56">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Maven-Dark.svg">
+    <img src="./assets/skill-icons/Maven-Light.svg" alt="Maven" width="56" height="56">
+  </picture>
+  <img src="./assets/skill-icons/Docker.svg" alt="Docker" width="56" height="56">
+  <img src="./assets/skill-icons/Git.svg" alt="Git" width="56" height="56">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Github-Dark.svg">
+    <img src="./assets/skill-icons/Github-Light.svg" alt="GitHub" width="56" height="56">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/GithubActions-Dark.svg">
+    <img src="./assets/skill-icons/GithubActions-Light.svg" alt="GitHub Actions" width="56" height="56">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/Markdown-Dark.svg">
+    <img src="./assets/skill-icons/Markdown-Light.svg" alt="Markdown" width="56" height="56">
   </picture>
 </p>
-
-`Jupyter Notebook`
 
 ## 科研与实验
 

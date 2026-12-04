@@ -34,4 +34,4 @@ python3 scripts/generate.py --design-only  # 离线重建 Banner 与打字动画
 
 ## 技术栈图标
 
-原版 SVG 来自 [Skill Icons](https://github.com/tandpfun/skill-icons/tree/7f7e691e71aec64e8354bf697835e009d1ad80f8)，随仓库保存在 `assets/skill-icons/`。有深浅两个版本的图标通过 `<picture>` 切换，原站使用单一版本的图标沿用原版。Jupyter Notebook 保留为文字。
+原版 SVG 来自 [Skill Icons](https://github.com/tandpfun/skill-icons/tree/7f7e691e71aec64e8354bf697835e009d1ad80f8)，随仓库保存在 `assets/skill-icons/`。有深浅两个版本的图标通过 `<picture>` 切换，原站使用单一版本的图标沿用原版。Jupyter Notebook 在 README 的科研与实验部分介绍。
