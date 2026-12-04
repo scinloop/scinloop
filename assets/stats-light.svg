@@ -1,14 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 154" width="960" height="154" role="img"><title>public repos 21, repo stars 2, followers 4, contributions 32</title>
-<rect x=".5" y=".5" width="959" height="153" rx="18" fill="#f5f9fc" stroke="#c9dbe7"/>
-<text x="32" y="52" fill="#426076" font-size="18" font-family="monospace" font-weight="700">PUBLIC REPOS</text>
-<text x="32" y="110" fill="#112739" font-size="42" font-family="system-ui, sans-serif" font-weight="700">21</text>
-<path d="M248 32v90" stroke="#c9dbe7"/>
-<text x="268" y="52" fill="#426076" font-size="18" font-family="monospace" font-weight="700">REPO STARS</text>
-<text x="268" y="110" fill="#112739" font-size="42" font-family="system-ui, sans-serif" font-weight="700">2</text>
-<path d="M484 32v90" stroke="#c9dbe7"/>
-<text x="504" y="52" fill="#426076" font-size="18" font-family="monospace" font-weight="700">FOLLOWERS</text>
-<text x="504" y="110" fill="#112739" font-size="42" font-family="system-ui, sans-serif" font-weight="700">4</text>
-<path d="M720 32v90" stroke="#c9dbe7"/>
-<text x="740" y="52" fill="#426076" font-size="18" font-family="monospace" font-weight="700">CONTRIBUTIONS</text>
-<text x="740" y="110" fill="#112739" font-size="42" font-family="system-ui, sans-serif" font-weight="700">32</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 284" width="470" height="284" role="img"><title>public repos 21, repo stars 2, followers 4, contributions · 365d 33, public commits 130, pull requests 0, merged prs 0, issues opened 0</title>
+<rect x=".5" y=".5" width="469" height="283" rx="18" fill="#f5f9fc" stroke="#c9dbe7"/>
+<text x="22" y="37" fill="#006c72" font-size="19" font-family="monospace" font-weight="700">GITHUB ACTIVITY</text>
+<text x="22" y="70" fill="#426076" font-size="13" font-family="monospace" font-weight="700">PUBLIC REPOS</text>
+<text x="22" y="96" fill="#112739" font-size="25" font-family="system-ui, sans-serif" font-weight="700">21</text>
+<text x="246" y="70" fill="#426076" font-size="13" font-family="monospace" font-weight="700">REPO STARS</text>
+<text x="246" y="96" fill="#112739" font-size="25" font-family="system-ui, sans-serif" font-weight="700">2</text>
+<text x="22" y="121" fill="#426076" font-size="13" font-family="monospace" font-weight="700">FOLLOWERS</text>
+<text x="22" y="147" fill="#112739" font-size="25" font-family="system-ui, sans-serif" font-weight="700">4</text>
+<text x="246" y="121" fill="#426076" font-size="13" font-family="monospace" font-weight="700">CONTRIBUTIONS · 365D</text>
+<text x="246" y="147" fill="#112739" font-size="25" font-family="system-ui, sans-serif" font-weight="700">33</text>
+<text x="22" y="172" fill="#426076" font-size="13" font-family="monospace" font-weight="700">PUBLIC COMMITS</text>
+<text x="22" y="198" fill="#112739" font-size="25" font-family="system-ui, sans-serif" font-weight="700">130</text>
+<text x="246" y="172" fill="#426076" font-size="13" font-family="monospace" font-weight="700">PULL REQUESTS</text>
+<text x="246" y="198" fill="#112739" font-size="25" font-family="system-ui, sans-serif" font-weight="700">0</text>
+<text x="22" y="223" fill="#426076" font-size="13" font-family="monospace" font-weight="700">MERGED PRS</text>
+<text x="22" y="249" fill="#112739" font-size="25" font-family="system-ui, sans-serif" font-weight="700">0</text>
+<text x="246" y="223" fill="#426076" font-size="13" font-family="monospace" font-weight="700">ISSUES OPENED</text>
+<text x="246" y="249" fill="#112739" font-size="25" font-family="system-ui, sans-serif" font-weight="700">0</text>
 </svg>

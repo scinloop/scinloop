@@ -1,6 +1,8 @@
 """Build the profile images from GitHub's public data and local design settings."""
 
 import argparse
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from html import escape
 from html.parser import HTMLParser
@@ -75,6 +77,20 @@ class CalendarParser(HTMLParser):
         return entries[-365:]
 
 
+def search_count(endpoint, query):
+    params = urlencode({"q": f"author:{USER} is:public {query}".strip(), "per_page": 1})
+    with request(f"https://api.github.com/search/{endpoint}?{params}", api=True) as response:
+        result = json.load(response)
+    if result["incomplete_results"]:
+        raise ValueError(f"Incomplete GitHub search results for {endpoint}: {query}")
+    return result["total_count"]
+
+
+def repository_languages(repo):
+    with request(f"https://api.github.com/repos/{repo['full_name']}/languages", api=True) as response:
+        return json.load(response)
+
+
 def fetch_data():
     parser = CalendarParser()
     with request(f"https://github.com/users/{USER}/contributions") as response:
@@ -97,14 +113,23 @@ def fetch_data():
         page += 1
     public = [repo for repo in repos if not repo["private"]]
     original = [repo for repo in public if not repo["fork"]]
+    languages = Counter()
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for breakdown in pool.map(repository_languages, original):
+            languages.update(breakdown)
+
     stats = [
         ("PUBLIC REPOS", len(public)),
         ("REPO STARS", sum(repo["stargazers_count"] for repo in original)),
         ("FOLLOWERS", user["followers"]),
-        ("CONTRIBUTIONS", sum(count for _, _, count in days)),
+        ("CONTRIBUTIONS · 365D", sum(count for _, _, count in days)),
+        ("PUBLIC COMMITS", search_count("commits", "")),
+        ("PULL REQUESTS", search_count("issues", "is:pr")),
+        ("MERGED PRS", search_count("issues", "is:pr is:merged")),
+        ("ISSUES OPENED", search_count("issues", "is:issue")),
     ]
     print(f"{days[0][0]} to {days[-1][0]} | {dict(stats)}")
-    return days, stats
+    return days, stats, languages
 
 
 def svg(width, height, title, content):
@@ -120,8 +145,8 @@ def label(x, y, value, size, color, bold=False, mono=True):
             f'font-family="{font}"{weight}>{escape(str(value))}</text>')
 
 
-def panel(height, p):
-    return (f'<rect x=".5" y=".5" width="959" height="{height - 1}" rx="18" '
+def panel(height, p, width=960):
+    return (f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="18" '
             f'fill="{p["bg"]}" stroke="{p["border"]}"/>')
 
 
@@ -171,15 +196,42 @@ def typing(p):
 
 
 def statistics(stats, p):
-    parts = [panel(154, p)]
+    parts = [panel(284, p, width=470)]
+    parts.append(label(22, 37, "GITHUB ACTIVITY", 19, p["accent"], True))
     for index, (name, count) in enumerate(stats):
-        x = 32 + index * 236
-        if index:
-            parts.append(f'<path d="M{x - 20} 32v90" stroke="{p["border"]}"/>')
-        parts.extend([label(x, 52, name, 18, p["muted"], True),
-                      label(x, 110, f"{count:,}", 42, p["ink"], True, mono=False)])
+        row, column = divmod(index, 2)
+        x, y = 22 + column * 224, 70 + row * 51
+        parts.extend([label(x, y, name, 13, p["muted"], True),
+                      label(x, y + 26, f"{count:,}", 25, p["ink"], True, mono=False)])
     title = ", ".join(f"{name.lower()} {count:,}" for name, count in stats)
-    return svg(960, 154, title, "\n".join(parts))
+    return svg(470, 284, title, "\n".join(parts))
+
+
+def language_card(languages, p):
+    parts = [panel(284, p, width=470), label(22, 37, "MOST USED LANGUAGES", 19, p["accent"], True)]
+    total = sum(languages.values())
+    ranked = sorted(languages.items(), key=lambda item: (-item[1], item[0]))
+    entries = ranked[:5]
+    if len(ranked) > 5:
+        entries.append(("Other", sum(size for _, size in ranked[5:])))
+    colors = (p["accent"], "#5688be", "#a675bb", "#c47947", "#879c49", p["muted"])
+    x = 22
+    summary = []
+    for i, ((name, size), color) in enumerate(zip(entries, colors)):
+        share = size / total
+        segment = 426 * share
+        parts.append(f'<rect x="{x:.2f}" y="58" width="{segment:.2f}" height="11" fill="{color}"/>')
+        x += segment
+        y = 103 + i * 26
+        percentage = f"{share:.1%}"
+        parts.extend([f'<circle cx="27" cy="{y - 5}" r="4.5" fill="{color}"/>',
+                      label(40, y, name, 15, p["ink"]),
+                      f'<g text-anchor="end">{label(448, y, percentage, 15, p["muted"])}</g>'])
+        summary.append(f"{name} {percentage}")
+    if not entries:
+        parts.append(label(22, 100, "No language data", 15, p["muted"]))
+    parts.append(label(22, 266, "BYTES IN PUBLIC NON-FORK REPOSITORIES", 12, p["muted"]))
+    return svg(470, 284, "Language usage: " + ", ".join(summary), "\n".join(parts))
 
 
 def prism(x, y, height, color, outline):
@@ -239,8 +291,9 @@ def main():
         images[f"banner-{theme}"] = banner(palette)
         images[f"typing-{theme}"] = typing(palette)
         if data:
-            days, stats = data
+            days, stats, languages = data
             images[f"stats-{theme}"] = statistics(stats, palette)
+            images[f"languages-{theme}"] = language_card(languages, palette)
             images[f"contributions-{theme}"] = contributions(days, palette)
     assets = ROOT / "assets"
     assets.mkdir(exist_ok=True)

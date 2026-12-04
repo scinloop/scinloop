@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 284" width="470" height="284" role="img"><title>Language usage: JavaScript 30.7%, Jupyter Notebook 25.2%, Vue 10.1%, HTML 8.3%, Java 7.6%, Other 18.1%</title>
+<rect x=".5" y=".5" width="469" height="283" rx="18" fill="#f5f9fc" stroke="#c9dbe7"/>
+<text x="22" y="37" fill="#006c72" font-size="19" font-family="monospace" font-weight="700">MOST USED LANGUAGES</text>
+<rect x="22.00" y="58" width="130.79" height="11" fill="#006c72"/>
+<circle cx="27" cy="98" r="4.5" fill="#006c72"/>
+<text x="40" y="103" fill="#112739" font-size="15" font-family="monospace">JavaScript</text>
+<g text-anchor="end"><text x="448" y="103" fill="#426076" font-size="15" font-family="monospace">30.7%</text></g>
+<rect x="152.79" y="58" width="107.34" height="11" fill="#5688be"/>
+<circle cx="27" cy="124" r="4.5" fill="#5688be"/>
+<text x="40" y="129" fill="#112739" font-size="15" font-family="monospace">Jupyter Notebook</text>
+<g text-anchor="end"><text x="448" y="129" fill="#426076" font-size="15" font-family="monospace">25.2%</text></g>
+<rect x="260.13" y="58" width="43.16" height="11" fill="#a675bb"/>
+<circle cx="27" cy="150" r="4.5" fill="#a675bb"/>
+<text x="40" y="155" fill="#112739" font-size="15" font-family="monospace">Vue</text>
+<g text-anchor="end"><text x="448" y="155" fill="#426076" font-size="15" font-family="monospace">10.1%</text></g>
+<rect x="303.29" y="58" width="35.17" height="11" fill="#c47947"/>
+<circle cx="27" cy="176" r="4.5" fill="#c47947"/>
+<text x="40" y="181" fill="#112739" font-size="15" font-family="monospace">HTML</text>
+<g text-anchor="end"><text x="448" y="181" fill="#426076" font-size="15" font-family="monospace">8.3%</text></g>
+<rect x="338.46" y="58" width="32.53" height="11" fill="#879c49"/>
+<circle cx="27" cy="202" r="4.5" fill="#879c49"/>
+<text x="40" y="207" fill="#112739" font-size="15" font-family="monospace">Java</text>
+<g text-anchor="end"><text x="448" y="207" fill="#426076" font-size="15" font-family="monospace">7.6%</text></g>
+<rect x="370.99" y="58" width="77.01" height="11" fill="#426076"/>
+<circle cx="27" cy="228" r="4.5" fill="#426076"/>
+<text x="40" y="233" fill="#112739" font-size="15" font-family="monospace">Other</text>
+<g text-anchor="end"><text x="448" y="233" fill="#426076" font-size="15" font-family="monospace">18.1%</text></g>
+<text x="22" y="266" fill="#426076" font-size="12" font-family="monospace">BYTES IN PUBLIC NON-FORK REPOSITORIES</text>
+</svg>
