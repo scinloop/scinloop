@@ -14,11 +14,11 @@
 
 ## 核心项目
 
-| 项目 | 公开实现 |
-| :--- | :--- |
-| [**Trove · 个人收藏站**](https://github.com/scinloop/Trove) | 在一个站点整理多类收藏和待办，使用 React、TypeScript、FastAPI 和 SQLite。 |
-| [**国科课铃**](https://github.com/scinloop/ucas-course-bell) | 国科大慕课课表查询与 QQ 上课提醒，提供独立课表导出工具。 |
-| [**操作系统课程设计**](https://github.com/scinloop/os2CourseDesign) | 使用 JavaFX 的操作系统课程设计。 |
+| 项目 | 功能亮点 | 技术 |
+| :--- | :--- | :--- |
+| **[Trove · 个人收藏站](https://github.com/scinloop/Trove)** | 集中管理漫画、小说、视频、游戏等收藏和待办。支持按标签筛选、同步 Bangumi 观看进度，以及分章导入和全文搜索。 | React · TypeScript · FastAPI · SQLite |
+| **[国科课铃](https://github.com/scinloop/ucas-course-bell)** | 查询国科大慕课课表，在次日有课时通过 QQ 发送提醒。也可用独立工具导出课表。 | Node.js · Docker · NapCat |
+| **[操作系统课程设计](https://github.com/scinloop/os2CourseDesign)** | 用 JavaFX 展示操作系统模拟。实现了 FCFS、时间片轮转等进程调度算法，以及首次适应、最佳适应等内存分配策略。 | Java · JavaFX · Maven |
 
 ## 技术栈
 
@@ -108,11 +108,11 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-    <img width="48%" src="./assets/stats-light.svg" alt="GitHub 活动：公开仓库、星标、关注者、过去 365 天的贡献，以及公开提交、PR、合并 PR 和 Issue。">
+    <img width="55%" src="./assets/stats-light.svg" alt="GitHub 活动：公开仓库、星标、关注者、过去 365 天的贡献，以及公开提交、PR、合并 PR 和 Issue。">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
-    <img width="48%" src="./assets/languages-light.svg" alt="按自有公开非 Fork 仓库的代码字节统计的语言占比。">
+    <img width="43%" src="./assets/languages-light.svg" alt="按自有公开非 Fork 仓库的代码字节统计的语言占比。">
   </picture>
 </p>
 

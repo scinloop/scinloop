@@ -196,19 +196,19 @@ def typing(p):
 
 
 def statistics(stats, p):
-    parts = [panel(284, p, width=470)]
-    parts.append(label(22, 37, "GITHUB ACTIVITY", 19, p["accent"], True))
+    parts = [panel(290, p, width=540)]
+    parts.append(label(24, 40, "GITHUB ACTIVITY", 23, p["accent"], True))
     for index, (name, count) in enumerate(stats):
         row, column = divmod(index, 2)
-        x, y = 22 + column * 224, 70 + row * 51
-        parts.extend([label(x, y, name, 13, p["muted"], True),
-                      label(x, y + 26, f"{count:,}", 25, p["ink"], True, mono=False)])
+        x, y = 24 + column * 266, 72 + row * 53
+        parts.extend([label(x, y, name, 17, p["muted"], True),
+                      label(x, y + 29, f"{count:,}", 32, p["ink"], True, mono=False)])
     title = ", ".join(f"{name.lower()} {count:,}" for name, count in stats)
-    return svg(470, 284, title, "\n".join(parts))
+    return svg(540, 290, title, "\n".join(parts))
 
 
 def language_card(languages, p):
-    parts = [panel(284, p, width=470), label(22, 37, "MOST USED LANGUAGES", 19, p["accent"], True)]
+    parts = [panel(290, p, width=420), label(22, 37, "MOST USED LANGUAGES", 19, p["accent"], True)]
     total = sum(languages.values())
     ranked = sorted(languages.items(), key=lambda item: (-item[1], item[0]))
     entries = ranked[:5]
@@ -219,19 +219,19 @@ def language_card(languages, p):
     summary = []
     for i, ((name, size), color) in enumerate(zip(entries, colors)):
         share = size / total
-        segment = 426 * share
+        segment = 376 * share
         parts.append(f'<rect x="{x:.2f}" y="58" width="{segment:.2f}" height="11" fill="{color}"/>')
         x += segment
         y = 103 + i * 26
         percentage = f"{share:.1%}"
         parts.extend([f'<circle cx="27" cy="{y - 5}" r="4.5" fill="{color}"/>',
                       label(40, y, name, 15, p["ink"]),
-                      f'<g text-anchor="end">{label(448, y, percentage, 15, p["muted"])}</g>'])
+                      f'<g text-anchor="end">{label(398, y, percentage, 15, p["muted"])}</g>'])
         summary.append(f"{name} {percentage}")
     if not entries:
         parts.append(label(22, 100, "No language data", 15, p["muted"]))
     parts.append(label(22, 266, "BYTES IN PUBLIC NON-FORK REPOSITORIES", 12, p["muted"]))
-    return svg(470, 284, "Language usage: " + ", ".join(summary), "\n".join(parts))
+    return svg(420, 290, "Language usage: " + ", ".join(summary), "\n".join(parts))
 
 
 def prism(x, y, height, color, outline):
