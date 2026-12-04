@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290" width="420" height="290" role="img"><title>Language usage: JavaScript 30.7%, Jupyter Notebook 25.2%, Vue 10.1%, HTML 8.3%, Java 7.6%, Other 18.1%</title>
-<rect x=".5" y=".5" width="419" height="289" rx="18" fill="#101a25" stroke="#314458"/>
-<text x="22" y="37" fill="#75e6d4" font-size="19" font-family="monospace" font-weight="700">MOST USED LANGUAGES</text>
-<rect x="22.00" y="58" width="115.44" height="11" fill="#75e6d4"/>
-<circle cx="27" cy="98" r="4.5" fill="#75e6d4"/>
-<text x="40" y="103" fill="#e7f4fc" font-size="15" font-family="monospace">JavaScript</text>
-<g text-anchor="end"><text x="398" y="103" fill="#a1b9cb" font-size="15" font-family="monospace">30.7%</text></g>
-<rect x="137.44" y="58" width="94.74" height="11" fill="#5688be"/>
-<circle cx="27" cy="124" r="4.5" fill="#5688be"/>
-<text x="40" y="129" fill="#e7f4fc" font-size="15" font-family="monospace">Jupyter Notebook</text>
-<g text-anchor="end"><text x="398" y="129" fill="#a1b9cb" font-size="15" font-family="monospace">25.2%</text></g>
-<rect x="232.18" y="58" width="38.10" height="11" fill="#a675bb"/>
-<circle cx="27" cy="150" r="4.5" fill="#a675bb"/>
-<text x="40" y="155" fill="#e7f4fc" font-size="15" font-family="monospace">Vue</text>
-<g text-anchor="end"><text x="398" y="155" fill="#a1b9cb" font-size="15" font-family="monospace">10.1%</text></g>
-<rect x="270.28" y="58" width="31.04" height="11" fill="#c47947"/>
-<circle cx="27" cy="176" r="4.5" fill="#c47947"/>
-<text x="40" y="181" fill="#e7f4fc" font-size="15" font-family="monospace">HTML</text>
-<g text-anchor="end"><text x="398" y="181" fill="#a1b9cb" font-size="15" font-family="monospace">8.3%</text></g>
-<rect x="301.32" y="58" width="28.71" height="11" fill="#879c49"/>
-<circle cx="27" cy="202" r="4.5" fill="#879c49"/>
-<text x="40" y="207" fill="#e7f4fc" font-size="15" font-family="monospace">Java</text>
-<g text-anchor="end"><text x="398" y="207" fill="#a1b9cb" font-size="15" font-family="monospace">7.6%</text></g>
-<rect x="330.03" y="58" width="67.97" height="11" fill="#a1b9cb"/>
-<circle cx="27" cy="228" r="4.5" fill="#a1b9cb"/>
-<text x="40" y="233" fill="#e7f4fc" font-size="15" font-family="monospace">Other</text>
-<g text-anchor="end"><text x="398" y="233" fill="#a1b9cb" font-size="15" font-family="monospace">18.1%</text></g>
-<text x="22" y="266" fill="#a1b9cb" font-size="12" font-family="monospace">BYTES IN PUBLIC NON-FORK REPOSITORIES</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 350" width="340" height="350" role="img"><title>Language usage: JavaScript 30.7%, Jupyter Notebook 25.2%, Vue 10.1%, HTML 8.3%, Java 7.6%, Other 18.1%</title>
+<rect x=".5" y=".5" width="339" height="349" rx="18" fill="#101a25" stroke="#314458"/>
+<text x="22" y="45" fill="#75e6d4" font-size="19" font-family="monospace" font-weight="700">MOST USED LANGUAGES</text>
+<rect x="22.00" y="68" width="90.88" height="11" fill="#75e6d4"/>
+<circle cx="27" cy="115" r="4.5" fill="#75e6d4"/>
+<text x="40" y="120" fill="#e7f4fc" font-size="15" font-family="monospace">JavaScript</text>
+<g text-anchor="end"><text x="318" y="120" fill="#a1b9cb" font-size="15" font-family="monospace">30.7%</text></g>
+<rect x="112.88" y="68" width="74.58" height="11" fill="#5688be"/>
+<circle cx="27" cy="147" r="4.5" fill="#5688be"/>
+<text x="40" y="152" fill="#e7f4fc" font-size="15" font-family="monospace">Jupyter Notebook</text>
+<g text-anchor="end"><text x="318" y="152" fill="#a1b9cb" font-size="15" font-family="monospace">25.2%</text></g>
+<rect x="187.46" y="68" width="29.99" height="11" fill="#a675bb"/>
+<circle cx="27" cy="179" r="4.5" fill="#a675bb"/>
+<text x="40" y="184" fill="#e7f4fc" font-size="15" font-family="monospace">Vue</text>
+<g text-anchor="end"><text x="318" y="184" fill="#a1b9cb" font-size="15" font-family="monospace">10.1%</text></g>
+<rect x="217.45" y="68" width="24.44" height="11" fill="#c47947"/>
+<circle cx="27" cy="211" r="4.5" fill="#c47947"/>
+<text x="40" y="216" fill="#e7f4fc" font-size="15" font-family="monospace">HTML</text>
+<g text-anchor="end"><text x="318" y="216" fill="#a1b9cb" font-size="15" font-family="monospace">8.3%</text></g>
+<rect x="241.89" y="68" width="22.60" height="11" fill="#879c49"/>
+<circle cx="27" cy="243" r="4.5" fill="#879c49"/>
+<text x="40" y="248" fill="#e7f4fc" font-size="15" font-family="monospace">Java</text>
+<g text-anchor="end"><text x="318" y="248" fill="#a1b9cb" font-size="15" font-family="monospace">7.6%</text></g>
+<rect x="264.49" y="68" width="53.51" height="11" fill="#a1b9cb"/>
+<circle cx="27" cy="275" r="4.5" fill="#a1b9cb"/>
+<text x="40" y="280" fill="#e7f4fc" font-size="15" font-family="monospace">Other</text>
+<g text-anchor="end"><text x="318" y="280" fill="#a1b9cb" font-size="15" font-family="monospace">18.1%</text></g>
+<text x="22" y="322" fill="#a1b9cb" font-size="12" font-family="monospace">BYTES IN PUBLIC NON-FORK REPOSITORIES</text>
 </svg>

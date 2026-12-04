@@ -1,20 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 290" width="540" height="290" role="img"><title>public repos 21, repo stars 2, followers 4, contributions · 365d 34, public commits 131, pull requests 0, merged prs 0, issues opened 0</title>
-<rect x=".5" y=".5" width="539" height="289" rx="18" fill="#f5f9fc" stroke="#c9dbe7"/>
-<text x="24" y="40" fill="#006c72" font-size="23" font-family="monospace" font-weight="700">GITHUB ACTIVITY</text>
-<text x="24" y="72" fill="#426076" font-size="17" font-family="monospace" font-weight="700">PUBLIC REPOS</text>
-<text x="24" y="101" fill="#112739" font-size="32" font-family="system-ui, sans-serif" font-weight="700">21</text>
-<text x="290" y="72" fill="#426076" font-size="17" font-family="monospace" font-weight="700">REPO STARS</text>
-<text x="290" y="101" fill="#112739" font-size="32" font-family="system-ui, sans-serif" font-weight="700">2</text>
-<text x="24" y="125" fill="#426076" font-size="17" font-family="monospace" font-weight="700">FOLLOWERS</text>
-<text x="24" y="154" fill="#112739" font-size="32" font-family="system-ui, sans-serif" font-weight="700">4</text>
-<text x="290" y="125" fill="#426076" font-size="17" font-family="monospace" font-weight="700">CONTRIBUTIONS · 365D</text>
-<text x="290" y="154" fill="#112739" font-size="32" font-family="system-ui, sans-serif" font-weight="700">34</text>
-<text x="24" y="178" fill="#426076" font-size="17" font-family="monospace" font-weight="700">PUBLIC COMMITS</text>
-<text x="24" y="207" fill="#112739" font-size="32" font-family="system-ui, sans-serif" font-weight="700">131</text>
-<text x="290" y="178" fill="#426076" font-size="17" font-family="monospace" font-weight="700">PULL REQUESTS</text>
-<text x="290" y="207" fill="#112739" font-size="32" font-family="system-ui, sans-serif" font-weight="700">0</text>
-<text x="24" y="231" fill="#426076" font-size="17" font-family="monospace" font-weight="700">MERGED PRS</text>
-<text x="24" y="260" fill="#112739" font-size="32" font-family="system-ui, sans-serif" font-weight="700">0</text>
-<text x="290" y="231" fill="#426076" font-size="17" font-family="monospace" font-weight="700">ISSUES OPENED</text>
-<text x="290" y="260" fill="#112739" font-size="32" font-family="system-ui, sans-serif" font-weight="700">0</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 346" width="530" height="346" role="img"><title>Stars earned: 2, Public commits: 132, Pull requests: 0, Merged PRs: 0, Issues opened: 0, Public repositories: 21, Followers: 4, Contributions · 365d: 35, 7 active days in the last 365 days</title>
+<rect x=".5" y=".5" width="529" height="345" rx="18" fill="#f5f9fc" stroke="#c9dbe7"/>
+<text x="26" y="45" fill="#006c72" font-size="28" font-family="system-ui, sans-serif" font-weight="700">scinloop’s GitHub Stats</text>
+<g transform="translate(26 66)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"/></g>
+<text x="60" y="84" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Stars earned</text>
+<g text-anchor="end"><text x="317" y="84" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">2</text></g>
+<g transform="translate(26 98)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></g>
+<text x="60" y="116" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Public commits</text>
+<g text-anchor="end"><text x="317" y="116" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">132</text></g>
+<g transform="translate(26 130)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/><path d="M6 7v10M18 17V9a3 3 0 0 0-3-3h-3m2-2-2 2 2 2"/></g>
+<text x="60" y="148" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Pull requests</text>
+<g text-anchor="end"><text x="317" y="148" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">0</text></g>
+<g transform="translate(26 162)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 7v10M18 7v2a5 5 0 0 1-5 5H6"/></g>
+<text x="60" y="180" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Merged PRs</text>
+<g text-anchor="end"><text x="317" y="180" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">0</text></g>
+<g transform="translate(26 194)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4m0 3v1"/></g>
+<text x="60" y="212" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Issues opened</text>
+<g text-anchor="end"><text x="317" y="212" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">0</text></g>
+<g transform="translate(26 226)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v15H5V4Zm0 12h14m-9-9h5"/></g>
+<text x="60" y="244" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Public repositories</text>
+<g text-anchor="end"><text x="317" y="244" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">21</text></g>
+<g transform="translate(26 258)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></g>
+<text x="60" y="276" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Followers</text>
+<g text-anchor="end"><text x="317" y="276" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">4</text></g>
+<g transform="translate(26 290)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 4v4m8-4v4M4 11h16m-8 4h4"/></g>
+<text x="60" y="308" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Contributions · 365d</text>
+<g text-anchor="end"><text x="317" y="308" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">35</text></g>
+<circle cx="426" cy="187" r="62" fill="none" stroke="#dce8ef" stroke-width="8"/>
+<circle cx="426" cy="187" r="62" fill="none" stroke="#006c72" stroke-width="8" pathLength="100" stroke-dasharray="1.918 100" stroke-linecap="round" transform="rotate(-90 426 187)"/>
+<g text-anchor="middle">
+<text x="426" y="188" fill="#112739" font-size="37" font-family="system-ui, sans-serif" font-weight="700">7</text>
+<text x="426" y="211" fill="#426076" font-size="13" font-family="system-ui, sans-serif" font-weight="700">active days</text>
+<text x="426" y="277" fill="#426076" font-size="12" font-family="monospace" font-weight="700">LAST 365 DAYS</text>
+</g>
 </svg>

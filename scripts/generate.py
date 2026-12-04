@@ -119,14 +119,14 @@ def fetch_data():
             languages.update(breakdown)
 
     stats = [
-        ("PUBLIC REPOS", len(public)),
-        ("REPO STARS", sum(repo["stargazers_count"] for repo in original)),
-        ("FOLLOWERS", user["followers"]),
-        ("CONTRIBUTIONS · 365D", sum(count for _, _, count in days)),
-        ("PUBLIC COMMITS", search_count("commits", "")),
-        ("PULL REQUESTS", search_count("issues", "is:pr")),
-        ("MERGED PRS", search_count("issues", "is:pr is:merged")),
-        ("ISSUES OPENED", search_count("issues", "is:issue")),
+        ("Stars earned", sum(repo["stargazers_count"] for repo in original)),
+        ("Public commits", search_count("commits", "")),
+        ("Pull requests", search_count("issues", "is:pr")),
+        ("Merged PRs", search_count("issues", "is:pr is:merged")),
+        ("Issues opened", search_count("issues", "is:issue")),
+        ("Public repositories", len(public)),
+        ("Followers", user["followers"]),
+        ("Contributions · 365d", sum(count for _, _, count in days)),
     ]
     print(f"{days[0][0]} to {days[-1][0]} | {dict(stats)}")
     return days, stats, languages
@@ -195,20 +195,51 @@ def typing(p):
 ''')
 
 
-def statistics(stats, p):
-    parts = [panel(290, p, width=540)]
-    parts.append(label(24, 40, "GITHUB ACTIVITY", 23, p["accent"], True))
-    for index, (name, count) in enumerate(stats):
-        row, column = divmod(index, 2)
-        x, y = 24 + column * 266, 72 + row * 53
-        parts.extend([label(x, y, name, 17, p["muted"], True),
-                      label(x, y + 29, f"{count:,}", 32, p["ink"], True, mono=False)])
-    title = ", ".join(f"{name.lower()} {count:,}" for name, count in stats)
-    return svg(540, 290, title, "\n".join(parts))
+def statistics(stats, days, p):
+    active = sum(count > 0 for _, _, count in days)
+    active_share = active / len(days)
+    icons = (
+        '<path d="m12 3 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"/>',
+        '<circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/>',
+        '<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/>'
+        '<path d="M6 7v10M18 17V9a3 3 0 0 0-3-3h-3m2-2-2 2 2 2"/>',
+        '<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/>'
+        '<path d="M6 7v10M18 7v2a5 5 0 0 1-5 5H6"/>',
+        '<circle cx="12" cy="12" r="8"/><path d="M12 8v4m0 3v1"/>',
+        '<path d="M5 4h14v15H5V4Zm0 12h14m-9-9h5"/>',
+        '<circle cx="12" cy="8" r="3"/><path d="M5 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/>',
+        '<rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 4v4m8-4v4M4 11h16m-8 4h4"/>',
+    )
+    parts = [panel(346, p, width=530),
+             label(26, 45, f"{USER}’s GitHub Stats", 28, p["accent"], True, mono=False)]
+    for index, ((name, count), icon) in enumerate(zip(stats, icons)):
+        y = 84 + index * 32
+        parts.extend([
+            f'<g transform="translate(26 {y - 18})" stroke="{p["accent"]}" '
+            f'fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{icon}</g>',
+            label(60, y, name, 19, p["ink"], True, mono=False),
+            f'<g text-anchor="end">{label(317, y, f"{count:,}", 19, p["ink"], True, mono=False)}</g>',
+        ])
+    parts.append(f'<circle cx="426" cy="187" r="62" fill="none" stroke="{p["grid"]}" stroke-width="8"/>')
+    if active:
+        parts.append(
+            f'<circle cx="426" cy="187" r="62" fill="none" stroke="{p["accent"]}" stroke-width="8" '
+            f'pathLength="100" stroke-dasharray="{100 * active_share:.3f} 100" stroke-linecap="round" '
+            'transform="rotate(-90 426 187)"/>'
+        )
+    parts.extend([
+        '<g text-anchor="middle">',
+        label(426, 188, active, 37, p["ink"], True, mono=False),
+        label(426, 211, "active days", 13, p["muted"], True, mono=False),
+        label(426, 277, f"LAST {len(days)} DAYS", 12, p["muted"], True),
+        '</g>',
+    ])
+    title = ", ".join(f"{name}: {count:,}" for name, count in stats)
+    return svg(530, 346, f"{title}, {active} active days in the last {len(days)} days", "\n".join(parts))
 
 
 def language_card(languages, p):
-    parts = [panel(290, p, width=420), label(22, 37, "MOST USED LANGUAGES", 19, p["accent"], True)]
+    parts = [panel(350, p, width=340), label(22, 45, "MOST USED LANGUAGES", 19, p["accent"], True)]
     total = sum(languages.values())
     ranked = sorted(languages.items(), key=lambda item: (-item[1], item[0]))
     entries = ranked[:5]
@@ -219,19 +250,19 @@ def language_card(languages, p):
     summary = []
     for i, ((name, size), color) in enumerate(zip(entries, colors)):
         share = size / total
-        segment = 376 * share
-        parts.append(f'<rect x="{x:.2f}" y="58" width="{segment:.2f}" height="11" fill="{color}"/>')
+        segment = 296 * share
+        parts.append(f'<rect x="{x:.2f}" y="68" width="{segment:.2f}" height="11" fill="{color}"/>')
         x += segment
-        y = 103 + i * 26
+        y = 120 + i * 32
         percentage = f"{share:.1%}"
         parts.extend([f'<circle cx="27" cy="{y - 5}" r="4.5" fill="{color}"/>',
                       label(40, y, name, 15, p["ink"]),
-                      f'<g text-anchor="end">{label(398, y, percentage, 15, p["muted"])}</g>'])
+                      f'<g text-anchor="end">{label(318, y, percentage, 15, p["muted"])}</g>'])
         summary.append(f"{name} {percentage}")
     if not entries:
-        parts.append(label(22, 100, "No language data", 15, p["muted"]))
-    parts.append(label(22, 266, "BYTES IN PUBLIC NON-FORK REPOSITORIES", 12, p["muted"]))
-    return svg(420, 290, "Language usage: " + ", ".join(summary), "\n".join(parts))
+        parts.append(label(22, 120, "No language data", 15, p["muted"]))
+    parts.append(label(22, 322, "BYTES IN PUBLIC NON-FORK REPOSITORIES", 12, p["muted"]))
+    return svg(340, 350, "Language usage: " + ", ".join(summary), "\n".join(parts))
 
 
 def prism(x, y, height, color, outline):
@@ -292,7 +323,7 @@ def main():
         images[f"typing-{theme}"] = typing(palette)
         if data:
             days, stats, languages = data
-            images[f"stats-{theme}"] = statistics(stats, palette)
+            images[f"stats-{theme}"] = statistics(stats, days, palette)
             images[f"languages-{theme}"] = language_card(languages, palette)
             images[f"contributions-{theme}"] = contributions(days, palette)
     assets = ROOT / "assets"

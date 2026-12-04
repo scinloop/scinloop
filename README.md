@@ -108,11 +108,11 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-    <img width="55%" src="./assets/stats-light.svg" alt="GitHub 活动：公开仓库、星标、关注者、过去 365 天的贡献，以及公开提交、PR、合并 PR 和 Issue。">
+    <img width="60%" src="./assets/stats-light.svg" alt="GitHub 活动：公开仓库、星标、关注者、过去 365 天的贡献，活跃天数，以及公开提交、PR、合并 PR 和 Issue。">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
-    <img width="43%" src="./assets/languages-light.svg" alt="按自有公开非 Fork 仓库的代码字节统计的语言占比。">
+    <img width="38%" src="./assets/languages-light.svg" alt="按自有公开非 Fork 仓库的代码字节统计的语言占比。">
   </picture>
 </p>
 
