@@ -105,15 +105,10 @@
 
 ## GitHub 统计
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-    <img width="49%" src="./assets/stats-light.svg" alt="GitHub 活动：公开仓库、星标、关注者、过去 365 天的贡献，活跃天数，以及公开提交、PR、合并 PR 和 Issue。">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
-    <img width="49%" src="./assets/languages-light.svg" alt="按自有公开非 Fork 仓库的代码字节统计的语言占比。">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dashboard-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-dashboard-light.svg">
+  <img width="960" src="./assets/stats-dashboard-light.svg" alt="左侧为 GitHub 活动与近 365 天活跃天数，右侧为自有公开非 Fork 仓库的语言占比。">
+</picture>
 
 [查看 GitHub 贡献记录](https://github.com/scinloop#js-contribution-activity)

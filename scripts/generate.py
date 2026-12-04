@@ -199,6 +199,11 @@ def typing(p):
 ''')
 
 
+STATS_CARD_WIDTH = 530
+STATS_CARD_HEIGHT = 346
+STATS_CARD_GAP = 14
+
+
 def statistics(stats, days, p):
     active = sum(count > 0 for _, _, count in days)
     active_share = active / len(days)
@@ -214,7 +219,7 @@ def statistics(stats, days, p):
         '<circle cx="12" cy="8" r="3"/><path d="M5 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/>',
         '<rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 4v4m8-4v4M4 11h16m-8 4h4"/>',
     )
-    parts = [panel(346, p, width=530),
+    parts = [panel(STATS_CARD_HEIGHT, p, width=STATS_CARD_WIDTH),
              label(26, 45, f"{USER}’s GitHub Stats", 28, p["accent"], True, mono=False)]
     for index, ((name, count), icon) in enumerate(zip(stats, icons)):
         y = 84 + index * 32
@@ -239,11 +244,11 @@ def statistics(stats, days, p):
         '</g>',
     ])
     title = ", ".join(f"{name}: {count:,}" for name, count in stats)
-    return svg(530, 346, f"{title}, {active} active days in the last {len(days)} days", "\n".join(parts))
+    return svg(STATS_CARD_WIDTH, STATS_CARD_HEIGHT, f"{title}, {active} active days in the last {len(days)} days", "\n".join(parts))
 
 
 def language_card(languages, p):
-    parts = [panel(346, p, width=530), label(26, 45, "Most Used Languages", 28, p["accent"], True, mono=False)]
+    parts = [panel(STATS_CARD_HEIGHT, p, width=STATS_CARD_WIDTH), label(26, 45, "Most Used Languages", 28, p["accent"], True, mono=False)]
     total = sum(languages.values())
     ranked = sorted(languages.items(), key=lambda item: (-item[1], item[0]))
     entries = ranked[:5]
@@ -266,7 +271,16 @@ def language_card(languages, p):
     if not entries:
         parts.append(label(26, 120, "No language data", 15, p["muted"]))
     parts.append(label(26, 322, "BYTES IN PUBLIC NON-FORK REPOSITORIES", 12, p["muted"]))
-    return svg(530, 346, "Language usage: " + ", ".join(summary), "\n".join(parts))
+    return svg(STATS_CARD_WIDTH, STATS_CARD_HEIGHT, "Language usage: " + ", ".join(summary), "\n".join(parts))
+
+
+def stats_dashboard(stats, days, languages, palette):
+    activity = statistics(stats, days, palette)
+    breakdown = language_card(languages, palette)
+    offset = STATS_CARD_WIDTH + STATS_CARD_GAP
+    content = f'{activity}<g transform="translate({offset} 0)">{breakdown}</g>'
+    return svg(offset + STATS_CARD_WIDTH, STATS_CARD_HEIGHT,
+               "GitHub activity and most used languages", content)
 
 
 def prism(x, y, height, color, outline):
@@ -327,8 +341,7 @@ def main():
         images[f"typing-{theme}"] = typing(palette)
         if data:
             days, stats, languages = data
-            images[f"stats-{theme}"] = statistics(stats, days, palette)
-            images[f"languages-{theme}"] = language_card(languages, palette)
+            images[f"stats-dashboard-{theme}"] = stats_dashboard(stats, days, languages, palette)
             images[f"contributions-{theme}"] = contributions(days, palette)
     assets = ROOT / "assets"
     assets.mkdir(exist_ok=True)
