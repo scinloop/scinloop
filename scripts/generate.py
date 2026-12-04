@@ -243,30 +243,30 @@ def statistics(stats, days, p):
 
 
 def language_card(languages, p):
-    parts = [panel(350, p, width=340), label(22, 45, "MOST USED LANGUAGES", 19, p["accent"], True)]
+    parts = [panel(346, p, width=530), label(26, 45, "Most Used Languages", 28, p["accent"], True, mono=False)]
     total = sum(languages.values())
     ranked = sorted(languages.items(), key=lambda item: (-item[1], item[0]))
     entries = ranked[:5]
     if len(ranked) > 5:
         entries.append(("Other", sum(size for _, size in ranked[5:])))
     colors = (p["accent"], "#5688be", "#a675bb", "#c47947", "#879c49", p["muted"])
-    x = 22
+    x = 26
     summary = []
     for i, ((name, size), color) in enumerate(zip(entries, colors)):
         share = size / total
-        segment = 296 * share
+        segment = 478 * share
         parts.append(f'<rect x="{x:.2f}" y="68" width="{segment:.2f}" height="11" fill="{color}"/>')
         x += segment
         y = 120 + i * 32
         percentage = f"{share:.1%}"
-        parts.extend([f'<circle cx="27" cy="{y - 5}" r="4.5" fill="{color}"/>',
-                      label(40, y, name, 15, p["ink"]),
-                      f'<g text-anchor="end">{label(318, y, percentage, 15, p["muted"])}</g>'])
+        parts.extend([f'<circle cx="31" cy="{y - 5}" r="4.5" fill="{color}"/>',
+                      label(46, y, name, 19, p["ink"], mono=False),
+                      f'<g text-anchor="end">{label(504, y, percentage, 19, p["ink"], True, mono=False)}</g>'])
         summary.append(f"{name} {percentage}")
     if not entries:
-        parts.append(label(22, 120, "No language data", 15, p["muted"]))
-    parts.append(label(22, 322, "BYTES IN PUBLIC NON-FORK REPOSITORIES", 12, p["muted"]))
-    return svg(340, 350, "Language usage: " + ", ".join(summary), "\n".join(parts))
+        parts.append(label(26, 120, "No language data", 15, p["muted"]))
+    parts.append(label(26, 322, "BYTES IN PUBLIC NON-FORK REPOSITORIES", 12, p["muted"]))
+    return svg(530, 346, "Language usage: " + ", ".join(summary), "\n".join(parts))
 
 
 def prism(x, y, height, color, outline):
