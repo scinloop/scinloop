@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1074 346" width="1074" height="346" role="img"><title>GitHub activity and most used languages</title>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 346" width="530" height="346" role="img"><title>Stars earned: 2, Public commits: 138, Pull requests: 0, Merged PRs: 0, Issues opened: 0, Public repositories: 22, Followers: 4, Contributions · 365d: 42, 8 active days in the last 365 days</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 346" width="530" height="346" role="img"><title>Stars earned: 4, Public commits: 138, Pull requests: 0, Merged PRs: 0, Issues opened: 0, Public repositories: 22, Followers: 5, Contributions · 365d: 42, 8 active days in the last 365 days</title>
 <rect x=".5" y=".5" width="529" height="345" rx="18" fill="#f5f9fc" stroke="#c9dbe7"/>
 <text x="26" y="45" fill="#006c72" font-size="28" font-family="system-ui, sans-serif" font-weight="700">scinloop’s GitHub Stats</text>
 <g transform="translate(26 66)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"/></g>
 <text x="60" y="84" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Stars earned</text>
-<g text-anchor="end"><text x="317" y="84" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">2</text></g>
+<g text-anchor="end"><text x="317" y="84" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">4</text></g>
 <g transform="translate(26 98)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></g>
 <text x="60" y="116" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Public commits</text>
 <g text-anchor="end"><text x="317" y="116" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">138</text></g>
@@ -22,7 +22,7 @@
 <g text-anchor="end"><text x="317" y="244" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">22</text></g>
 <g transform="translate(26 258)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></g>
 <text x="60" y="276" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Followers</text>
-<g text-anchor="end"><text x="317" y="276" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">4</text></g>
+<g text-anchor="end"><text x="317" y="276" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">5</text></g>
 <g transform="translate(26 290)" stroke="#006c72" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 4v4m8-4v4M4 11h16m-8 4h4"/></g>
 <text x="60" y="308" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Contributions · 365d</text>
 <g text-anchor="end"><text x="317" y="308" fill="#112739" font-size="19" font-family="system-ui, sans-serif" font-weight="700">42</text></g>
