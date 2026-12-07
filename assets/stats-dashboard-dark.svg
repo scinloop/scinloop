@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1074 346" width="1074" height="346" role="img"><title>GitHub activity and most used languages</title>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 346" width="530" height="346" role="img"><title>Stars earned: 4, Public commits: 138, Pull requests: 0, Merged PRs: 0, Issues opened: 0, Public repositories: 22, Followers: 5, Contributions · 365d: 42, 8 active days in the last 365 days</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 346" width="530" height="346" role="img"><title>Stars earned: 4, Public commits: 86, Pull requests: 0, Merged PRs: 0, Issues opened: 0, Public repositories: 14, Followers: 5, Contributions · 365d: 42, 8 active days in the last 365 days</title>
 <rect x=".5" y=".5" width="529" height="345" rx="18" fill="#101a25" stroke="#314458"/>
 <text x="26" y="45" fill="#75e6d4" font-size="28" font-family="system-ui, sans-serif" font-weight="700">scinloop’s GitHub Stats</text>
 <g transform="translate(26 66)" stroke="#75e6d4" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"/></g>
@@ -7,7 +7,7 @@
 <g text-anchor="end"><text x="317" y="84" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">4</text></g>
 <g transform="translate(26 98)" stroke="#75e6d4" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></g>
 <text x="60" y="116" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Public commits</text>
-<g text-anchor="end"><text x="317" y="116" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">138</text></g>
+<g text-anchor="end"><text x="317" y="116" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">86</text></g>
 <g transform="translate(26 130)" stroke="#75e6d4" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/><path d="M6 7v10M18 17V9a3 3 0 0 0-3-3h-3m2-2-2 2 2 2"/></g>
 <text x="60" y="148" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Pull requests</text>
 <g text-anchor="end"><text x="317" y="148" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">0</text></g>
@@ -19,7 +19,7 @@
 <g text-anchor="end"><text x="317" y="212" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">0</text></g>
 <g transform="translate(26 226)" stroke="#75e6d4" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v15H5V4Zm0 12h14m-9-9h5"/></g>
 <text x="60" y="244" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Public repositories</text>
-<g text-anchor="end"><text x="317" y="244" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">22</text></g>
+<g text-anchor="end"><text x="317" y="244" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">14</text></g>
 <g transform="translate(26 258)" stroke="#75e6d4" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></g>
 <text x="60" y="276" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">Followers</text>
 <g text-anchor="end"><text x="317" y="276" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">5</text></g>
@@ -34,33 +34,33 @@
 <text x="426" y="277" fill="#a1b9cb" font-size="12" font-family="monospace" font-weight="700">LAST 365 DAYS</text>
 </g>
 </svg>
-<g transform="translate(544 0)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 346" width="530" height="346" role="img"><title>Language usage: JavaScript 32.9%, Jupyter Notebook 24.1%, Vue 9.7%, HTML 7.9%, Java 7.3%, Other 18.1%</title>
+<g transform="translate(544 0)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 346" width="530" height="346" role="img"><title>Language usage: Vue 23.4%, JavaScript 20.0%, CSS 14.4%, Java 14.3%, Python 11.8%, Other 16.0%</title>
 <rect x=".5" y=".5" width="529" height="345" rx="18" fill="#101a25" stroke="#314458"/>
 <text x="26" y="45" fill="#75e6d4" font-size="28" font-family="system-ui, sans-serif" font-weight="700">Most Used Languages</text>
-<rect x="26.00" y="68" width="157.29" height="11" fill="#75e6d4"/>
+<rect x="26.00" y="68" width="112.05" height="11" fill="#75e6d4"/>
 <circle cx="31" cy="115" r="4.5" fill="#75e6d4"/>
-<text x="46" y="120" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">JavaScript</text>
-<g text-anchor="end"><text x="504" y="120" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">32.9%</text></g>
-<rect x="183.29" y="68" width="115.23" height="11" fill="#5688be"/>
+<text x="46" y="120" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">Vue</text>
+<g text-anchor="end"><text x="504" y="120" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">23.4%</text></g>
+<rect x="138.05" y="68" width="95.41" height="11" fill="#5688be"/>
 <circle cx="31" cy="147" r="4.5" fill="#5688be"/>
-<text x="46" y="152" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">Jupyter Notebook</text>
-<g text-anchor="end"><text x="504" y="152" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">24.1%</text></g>
-<rect x="298.52" y="68" width="46.34" height="11" fill="#a675bb"/>
+<text x="46" y="152" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">JavaScript</text>
+<g text-anchor="end"><text x="504" y="152" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">20.0%</text></g>
+<rect x="233.45" y="68" width="69.04" height="11" fill="#a675bb"/>
 <circle cx="31" cy="179" r="4.5" fill="#a675bb"/>
-<text x="46" y="184" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">Vue</text>
-<g text-anchor="end"><text x="504" y="184" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">9.7%</text></g>
-<rect x="344.86" y="68" width="37.76" height="11" fill="#c47947"/>
+<text x="46" y="184" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">CSS</text>
+<g text-anchor="end"><text x="504" y="184" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">14.4%</text></g>
+<rect x="302.49" y="68" width="68.57" height="11" fill="#c47947"/>
 <circle cx="31" cy="211" r="4.5" fill="#c47947"/>
-<text x="46" y="216" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">HTML</text>
-<g text-anchor="end"><text x="504" y="216" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">7.9%</text></g>
-<rect x="382.61" y="68" width="34.92" height="11" fill="#879c49"/>
+<text x="46" y="216" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">Java</text>
+<g text-anchor="end"><text x="504" y="216" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">14.3%</text></g>
+<rect x="371.06" y="68" width="56.57" height="11" fill="#879c49"/>
 <circle cx="31" cy="243" r="4.5" fill="#879c49"/>
-<text x="46" y="248" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">Java</text>
-<g text-anchor="end"><text x="504" y="248" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">7.3%</text></g>
-<rect x="417.53" y="68" width="86.47" height="11" fill="#a1b9cb"/>
+<text x="46" y="248" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">Python</text>
+<g text-anchor="end"><text x="504" y="248" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">11.8%</text></g>
+<rect x="427.63" y="68" width="76.37" height="11" fill="#a1b9cb"/>
 <circle cx="31" cy="275" r="4.5" fill="#a1b9cb"/>
 <text x="46" y="280" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif">Other</text>
-<g text-anchor="end"><text x="504" y="280" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">18.1%</text></g>
+<g text-anchor="end"><text x="504" y="280" fill="#e7f4fc" font-size="19" font-family="system-ui, sans-serif" font-weight="700">16.0%</text></g>
 <text x="26" y="322" fill="#a1b9cb" font-size="12" font-family="monospace">BYTES IN PUBLIC NON-FORK REPOSITORIES</text>
 </svg>
 </g>
