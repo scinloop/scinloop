@@ -63,6 +63,10 @@
   <img src="./assets/skill-icons/FastAPI.svg" alt="FastAPI" width="56" height="56">
   <img src="./assets/skill-icons/SQLite.svg" alt="SQLite" width="56" height="56">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/PyTorch-Dark.svg">
+    <img src="./assets/skill-icons/PyTorch-Light.svg" alt="PyTorch" width="56" height="56">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skill-icons/TensorFlow-Dark.svg">
     <img src="./assets/skill-icons/TensorFlow-Light.svg" alt="TensorFlow" width="56" height="56">
   </picture>
@@ -89,6 +93,8 @@
     <img src="./assets/skill-icons/Markdown-Light.svg" alt="Markdown" width="56" height="56">
   </picture>
 </p>
+
+<p align="center">机器学习 · 深度学习</p>
 
 ## 科研与实验
 
